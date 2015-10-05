@@ -148,6 +148,7 @@ try {
 ```
 
 This will show an overlay.
+
 ![interstitial custom appearance](wiki/images/overlay.png)
 
 ## Loading banner
@@ -174,7 +175,9 @@ AffiliateManager.getInstance().preloadBanner(bannerLayout, new PreloadEventListe
     }
 });
 ```
+
 This will show a banner.
+
 ![interstitial custom appearance](wiki/images/banner.png)
 
 ## Further information
