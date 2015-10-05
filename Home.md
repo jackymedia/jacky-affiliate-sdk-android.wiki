@@ -11,7 +11,6 @@ Welcome to the jacky-affiliate-sdk-android wiki!
 * [Loading banner](#loading-banner)
 * [further information](#further-information)
 
-
 ## Install the SDK
 ### Manual
 
