@@ -20,6 +20,8 @@ Download the latest [SDK archive ZIP](https://github.com/jackymedia/jacky-affili
 
 ### Step 2: Add Jacky Affiliate AAR to project
 Open the folder that was unzipped and drag and drop the ```jackyaffiliatesdk.aar``` into the ```libs``` directory of your project.
+![Affiliate AAR](wiki/images/affiliate_aar_drag_drop.png)
+
 
 ## Integrate
 ### Add dependencies setting
