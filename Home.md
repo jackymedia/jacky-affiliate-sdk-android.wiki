@@ -45,6 +45,14 @@ dependencies {
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
 
+### Modify proguard.cfg (if your app has proguard enabled.)
+```
+-dontwarn com.jackymedia.affiliate.**
+
+-keep class com.jackymedia.affiliate.** { *; }
+-keep interface com.jackymedia.affiliate.** { *; }
+```
+
 ## Test mode
 To make initial testing easier for you, we provide a test mode, which allows you to test all features of the SDK without further configuration in the Jacky Affiliate Dashboard. When test mode is active, the SDK shows only demo ads.
 
