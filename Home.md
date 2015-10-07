@@ -33,6 +33,7 @@ repositories {
 }
 
 dependencies {
+    compile 'com.google.android.gms:play-services-ads:7.8.0'
     compile(name:'jackyaffiliatesdk', ext:'aar')
 }
 ```
