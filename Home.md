@@ -1,4 +1,6 @@
 Welcome to the jacky-affiliate-sdk-android wiki!
+
+# Getting Started
 ## Table of Contents
 * [Install the SDK](#install-the-sdk)
 * [Integrate into your project](#integrate)
